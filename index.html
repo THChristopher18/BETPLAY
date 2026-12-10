@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BETPLAY - Análisis y Combinadas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Cabecera -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="menuToggle" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="index.html" class="brand-logo">BETPLAY</a>
+    </div>
+    <div class="topbar-right">
+      <span class="balance-badge" id="userBalance">35,0</span>
+      <div class="profile-icon" title="Perfil">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navegación oculta bajo las 3 rayas -->
+  <nav class="drawer-menu" id="drawerMenu">
+    <a href="index.html" class="active">1. Apostadores Avanzados</a>
+    <a href="principiantes.html">2. Usuarios Principiantes</a>
+    <a href="segundoplano.html">3. Seguimiento en Vivo</a>
+  </nav>
+
+  <!-- Contenido Principal -->
+  <main class="layout-two-cols">
+    
+    <!-- Zona Central: Evento y Mercados -->
+    <section class="main-panel">
+      <div class="match-header">
+        <h1>Alianza Lima — Universitario de Deportes</h1>
+      </div>
+
+      <div class="markets-card">
+        <!-- Mercado 1X2 -->
+        <div class="odds-grid-3">
+          <button class="odd-box" data-market="Resultado Final" data-pick="Gana (Alianza Lima)" data-odd="3.00">
+            <span class="odd-label">GANA</span>
+            <span class="odd-value">3,00</span>
+          </button>
+          <button class="odd-box" data-market="Resultado Final" data-pick="Empate" data-odd="2.00">
+            <span class="odd-label">EMPATE</span>
+            <span class="odd-value">2,00</span>
+          </button>
+          <button class="odd-box" data-market="Resultado Final" data-pick="Visitante (Universitario)" data-odd="5.32">
+            <span class="odd-label">VISITANTE</span>
+            <span class="odd-value">5,32</span>
+          </button>
+        </div>
+
+        <!-- Mercado Más / Menos -->
+        <div class="over-under-section">
+          <h2>Más / menos</h2>
+          <div class="ou-columns">
+            <div class="ou-col">
+              <button class="ou-row" data-market="Total Goles" data-pick="Más de 0,5" data-odd="1.15">
+                <span>0,5</span>
+                <span class="odd-mini">1,15</span>
+              </button>
+              <button class="ou-row" data-market="Total Goles" data-pick="Más de 1,5" data-odd="1.45">
+                <span>1,5</span>
+                <span class="odd-mini">1,45</span>
+              </button>
+              <button class="ou-row" data-market="Total Goles" data-pick="Más de 2,5" data-odd="2.10">
+                <span>2,5</span>
+                <span class="odd-mini">2,10</span>
+              </button>
+            </div>
+
+            <div class="ou-divider"></div>
+
+            <div class="ou-col">
+              <button class="ou-row" data-market="Total Goles" data-pick="Más de 3,5" data-odd="3.40">
+                <span>3,5</span>
+                <span class="odd-mini">3,40</span>
+              </button>
+              <button class="ou-row" data-market="Total Goles" data-pick="Más de 4,5" data-odd="5.80">
+                <span>4,5</span>
+                <span class="odd-mini">5,80</span>
+              </button>
+              <button class="ou-row" data-market="Total Goles" data-pick="Más de 5,5" data-odd="9.50">
+                <span>5,5</span>
+                <span class="odd-mini">9,50</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boletín de Apuesta Derecho -->
+    <aside class="betslip-panel">
+      <div class="betslip-tabs">
+        <button class="tab-btn" id="tabSimple">SIMPLE <span id="simpleOddPreview">4,38</span></button>
+        <button class="tab-btn active" id="tabCombinada">COMBINADA <span class="cuota-tag">CUOTA <strong id="totalOddDisplay">4,38</strong></span></button>
+      </div>
+
+      <div class="betslip-list" id="betslipList">
+        <!-- Se llena dinámicamente con JS, con 3 selecciones iniciales como en el boceto -->
+      </div>
+
+      <div class="betslip-footer">
+        <div class="stake-box">
+          <label for="stakeInput">Importe (S/)</label>
+          <input type="number" id="stakeInput" value="10" min="1" step="1">
+        </div>
+        <div class="potential-win">
+          <span>Ganancia est.:</span>
+          <strong id="potentialWin">43,80</strong>
+        </div>
+        <button class="btn-apostar" id="placeBetBtn">APOSTAR</button>
+      </div>
+    </aside>
+
+  </main>
+
+  <script src="java.js"></script>
+</body>
+</html>

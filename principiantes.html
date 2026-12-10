@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BETPLAY - Principiantes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Cabecera -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="menuToggle" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="index.html" class="brand-logo">BETPLAY</a>
+    </div>
+    <div class="topbar-right">
+      <span class="balance-badge">35,0</span>
+      <div class="profile-icon" title="Perfil">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navegación oculta bajo las 3 rayas -->
+  <nav class="drawer-menu" id="drawerMenu">
+    <a href="index.html">1. Apostadores Avanzados</a>
+    <a href="principiantes.html" class="active">2. Usuarios Principiantes</a>
+    <a href="segundoplano.html">3. Seguimiento en Vivo</a>
+  </nav>
+
+  <!-- Contenido Principal Principiantes -->
+  <main class="principiantes-container">
+    
+    <!-- Barra de acciones/filtros superior -->
+    <div class="filter-bar">
+      <div class="filter-left">
+        <span class="circle-badge">★</span>
+        <span class="filter-title">YA COMBINADAS</span>
+      </div>
+      <div class="filter-right">
+        <label for="filterSelect">FILTRAR POR</label>
+        <select id="filterSelect" class="filter-select">
+          <option value="todas">Todas</option>
+          <option value="seguras">Más seguras</option>
+          <option value="cuota-alta">Mayor cuota</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- 4 Tarjetas Verticales según boceto -->
+    <section class="cards-grid-4" id="beginnerCards">
+      
+      <article class="combo-card" data-category="seguras">
+        <div class="card-top-dot"></div>
+        <h3>Clásico Seguro</h3>
+        <p class="card-match">Alianza Lima vs Universitario</p>
+        <ul class="card-picks">
+          <li>Alianza o Empate</li>
+          <li>Más de 1,5 goles</li>
+        </ul>
+        <div class="card-odd">Cuota: <strong>2,15</strong></div>
+        <button class="btn-card-select" onclick="selectPresetCombo('Clásico Seguro', 2.15)">Elegir</button>
+      </article>
+
+      <article class="combo-card" data-category="cuota-alta">
+        <div class="card-top-dot"></div>
+        <h3>Goles en el Clásico</h3>
+        <p class="card-match">Alianza Lima vs Universitario</p>
+        <ul class="card-picks">
+          <li>Ambos equipos anotan</li>
+          <li>Más de 2,5 goles</li>
+        </ul>
+        <div class="card-odd">Cuota: <strong>3,40</strong></div>
+        <button class="btn-card-select" onclick="selectPresetCombo('Goles en el Clásico', 3.40)">Elegir</button>
+      </article>
+
+      <article class="combo-card" data-category="cuota-alta">
+        <div class="card-top-dot"></div>
+        <h3>Triunfo Local</h3>
+        <p class="card-match">Alianza Lima vs Universitario</p>
+        <ul class="card-picks">
+          <li>Gana Alianza Lima</li>
+          <li>Más de 0,5 goles</li>
+        </ul>
+        <div class="card-odd">Cuota: <strong>3,25</strong></div>
+        <button class="btn-card-select" onclick="selectPresetCombo('Triunfo Local', 3.25)">Elegir</button>
+      </article>
+
+      <article class="combo-card" data-category="seguras">
+        <div class="card-top-dot"></div>
+        <h3>Golpe Visitante</h3>
+        <p class="card-match">Alianza Lima vs Universitario</p>
+        <ul class="card-picks">
+          <li>Empate o Universitario</li>
+          <li>Menos de 3,5 goles</li>
+        </ul>
+        <div class="card-odd">Cuota: <strong>2,45</strong></div>
+        <button class="btn-card-select" onclick="selectPresetCombo('Golpe Visitante', 2.45)">Elegir</button>
+      </article>
+
+    </section>
+  </main>
+
+  <script src="java.js"></script>
+</body>
+</html>

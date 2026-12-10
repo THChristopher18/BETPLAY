@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BETPLAY - En Vivo / Cash Out</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Cabecera -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="menuToggle" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="index.html" class="brand-logo">BETPLAY</a>
+    </div>
+    <div class="topbar-right">
+      <span class="balance-badge" id="liveBalance">35,0</span>
+      <div class="profile-icon" title="Perfil">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navegación oculta bajo las 3 rayas -->
+  <nav class="drawer-menu" id="drawerMenu">
+    <a href="index.html">1. Apostadores Avanzados</a>
+    <a href="principiantes.html">2. Usuarios Principiantes</a>
+    <a href="segundoplano.html" class="active">3. Seguimiento en Vivo</a>
+  </nav>
+
+  <!-- Contenido Principal -->
+  <main class="layout-two-cols">
+    
+    <!-- Columna Izquierda: Cancha + Mercados Rápidos -->
+    <section class="main-panel">
+      
+      <!-- Cancha de Fútbol SVG fiel al boceto -->
+      <div class="pitch-container">
+        <div class="pitch-scoreboard">
+          <span>Alianza Lima <strong>1</strong></span>
+          <span class="live-minute">64'</span>
+          <span><strong>0</strong> Universitario</span>
+        </div>
+        <svg class="football-pitch" viewBox="0 0 600 320" preserveAspectRatio="xMidYMid meet">
+          <!-- Césped -->
+          <rect x="10" y="10" width="580" height="300" rx="8" fill="#186A3B" stroke="#FFFFFF" stroke-width="3"/>
+          <!-- Línea media y círculo central -->
+          <line x1="300" y1="10" x2="300" y2="310" stroke="#FFFFFF" stroke-width="2.5"/>
+          <circle cx="300" cy="160" r="45" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+          <circle cx="300" cy="160" r="4" fill="#FFFFFF"/>
+          <!-- Área izquierda -->
+          <rect x="10" y="75" width="95" height="170" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+          <rect x="10" y="115" width="35" height="90" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+          <circle cx="72" cy="160" r="3" fill="#FFFFFF"/>
+          <!-- Área derecha -->
+          <rect x="495" y="75" width="95" height="170" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+          <rect x="555" y="115" width="35" height="90" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+          <circle cx="528" cy="160" r="3" fill="#FFFFFF"/>
+          <!-- Posición de balón / acción -->
+          <circle cx="245" cy="120" r="6" fill="#FF3D00" stroke="#FFFFFF" stroke-width="2"/>
+        </svg>
+      </div>
+
+      <!-- Mercados inferiores según boceto -->
+      <div class="markets-card">
+        <h3 class="section-subtitle">POPULARES</h3>
+        <div class="odds-grid-3">
+          <button class="odd-box" data-odd="1.65">
+            <span class="odd-label">1</span>
+            <span class="odd-value">1,65</span>
+          </button>
+          <button class="odd-box" data-odd="3.40">
+            <span class="odd-label">X</span>
+            <span class="odd-value">3,40</span>
+          </button>
+          <button class="odd-box" data-odd="5.50">
+            <span class="odd-label">2</span>
+            <span class="odd-value">5,50</span>
+          </button>
+        </div>
+
+        <h3 class="section-subtitle" style="margin-top: 14px;">Más / menos</h3>
+        <div class="odds-grid-3">
+          <button class="odd-box" data-odd="1.40">
+            <span class="odd-label">+1,5</span>
+            <span class="odd-value">1,40</span>
+          </button>
+          <button class="odd-box" data-odd="2.25">
+            <span class="odd-label">+2,5</span>
+            <span class="odd-value">2,25</span>
+          </button>
+          <button class="odd-box" data-odd="3.90">
+            <span class="odd-label">+3,5</span>
+            <span class="odd-value">3,90</span>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Panel Derecho: IP CASH y Retiro -->
+    <aside class="betslip-panel">
+      <div class="ip-cash-header">
+        <label class="toggle-switch">
+          <input type="checkbox" id="ipCashToggle" checked>
+          <span class="slider"></span>
+        </label>
+        <span class="ip-cash-label">IP CASH</span>
+      </div>
+
+      <div class="cashout-card">
+        <div class="cashout-odd">4,34</div>
+        <div class="cashout-lines">
+          <div class="cash-line">
+            <span>Alianza Lima - Gana</span>
+            <strong>3,00</strong>
+          </div>
+          <div class="cash-line">
+            <span>Más de 1,5 Goles</span>
+            <strong>1,45</strong>
+          </div>
+          <div class="cash-line">
+            <span>Combinada activa</span>
+            <strong>S/ 10,00</strong>
+          </div>
+        </div>
+        <button class="btn-cash" id="cashOutBtn">CASH (S/ 28,50)</button>
+      </div>
+    </aside>
+
+  </main>
+
+  <script src="java.js"></script>
+</body>
+</html>
